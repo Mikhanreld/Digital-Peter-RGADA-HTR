@@ -4,7 +4,6 @@
 **Potanin M., Dimitrov D., Bataev V., Shonenkov A., Karachev D., Novopoltsev M., Chertok A.** *Digital Peter: New Dataset, Competition and Handwriting Recognition Methods* // Proceedings of the 6th International Workshop on Historical Document Imaging and Processing (HIP '21). — New York: ACM, 2021. — P. 43–48. DOI: `10.1145/3476887.3476892`.
 
 **Автор:** Егоров Михаил Олегович  
-**Репозиторий:** https://github.com/Mikhanreld/Digital-Peter-RGADA-HTR
 
 ---
 
